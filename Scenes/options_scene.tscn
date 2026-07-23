@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://6fbr8wv5eplm"]
 
+[ext_resource type="VideoStream" uid="uid://cywjy6nckgrpj" path="res://Assets/bitgrid-upscaled.ogv" id="1_3ighr"]
+
 [node name="Options" type="Node2D" unique_id=414378114]
+
+[node name="AnimatedBackground" type="VideoStreamPlayer" parent="." unique_id=1242436582]
+visible = false
+offset_left = 5.0
+offset_right = 1925.0
+offset_bottom = 1080.0
+offset_transform_enabled = true
+stream = ExtResource("1_3ighr")
+autoplay = true
+loop = true
